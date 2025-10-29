@@ -42,7 +42,7 @@ A sequência é repetida continuamente para simular o comportamento de um semáf
 - O uso de POO no código garante melhor organização e reuso da lógica de controle das luzes.
 - O uso de **ponteiros** foi aplicado para ilustrar seu funcionamento e importância prática na linguagem C, permitindo o controle direto dos objetos que representam os LEDs.
 
-## 💻 Código
+## Código
 
 &emsp; O código desenvolvido implementa a sequência de acendimento das luzes utilizando uma classe `TrafficLight`, com ponteiro para alternar entre os LEDs.<br><br>&emsp; Cada cor é acionada pelo tempo correspondente, garantindo o comportamento contínuo do semáforo.
 
@@ -127,6 +127,8 @@ void loop() {
 ```
 
 ## Demonstração
+
+https://youtu.be/5SWa6SBnd6k
 
 ## Lista dos Componentes
 
